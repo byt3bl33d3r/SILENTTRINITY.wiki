@@ -1,5 +1,3 @@
-# Generating stagers
-
 ## Using stvenom.py
 
 Generate a stager for SILENTTRINITY using ***stvenom.py*** is piece of cake.
