@@ -1,5 +1,5 @@
 ## Server machine.
-### Install Python 3.7.0 on Ubuntu, Debian and LinuxMint.
+### Installing Python 3.7.0 on Ubuntu, Debian, and LinuxMint.
 
 ```
 $ sudo apt-get install build-essential checkinstall
@@ -12,6 +12,10 @@ $ sudo ./configure --enable-optimizations
 $ make
 $ sudo make install
 ```
+
+### Installing IronPython 
+
+Go to https://github.com/IronLanguages/ironpython2/releases and download the latest release.
 
 ### Install Python 3.7.0 on Windows.
 
