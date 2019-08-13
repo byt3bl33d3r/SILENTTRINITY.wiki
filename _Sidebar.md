@@ -16,3 +16,6 @@
 # Advanced
 1. [Recompiling Stagers](https://github.com/byt3bl33d3r/SILENTTRINITY/wiki/Recompiling-Stagers)
 2. [Generating Stageless Payloads](https://github.com/byt3bl33d3r/SILENTTRINITY/wiki/Generating-Stageless-Payloads)
+
+# Misc
+1. [Known Bugs & Fixes](https://github.com/byt3bl33d3r/SILENTTRINITY/wiki/Known-Bugs-&-Fixes)
