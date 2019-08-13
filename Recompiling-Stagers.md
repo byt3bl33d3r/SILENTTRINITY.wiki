@@ -1,6 +1,6 @@
 # Recompiling Stagers
 
-Eventually the .NET assembly embedded in the various stagers in is gonna get flagged by some AV/EDR product, usually the easiest way to get around this is just to recompile it and replace the base64 encoded and compressed assembly in each stager template (e.g. ps1, xml, xsl etc..) 
+Eventually the .NET assembly embedded in the various stagers is gonna get flagged by some AV/EDR product, usually the easiest way to get around this is just to recompile it and replace the base64 encoded and compressed assembly in each stager template (e.g. ps1, xml, xsl etc..) 
 
 1) Download Visual Studio, [Out-CompressedDll.ps1](https://github.com/PowerShellMafia/PowerSploit/blob/master/ScriptModification/Out-CompressedDll.ps1), and [Naga](https://github.com/byt3bl33d3r/Naga) (the SILENTTRINITY C# stager)
 2) Open the project solution from Naga in Visual Studio
