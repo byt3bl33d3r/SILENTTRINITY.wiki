@@ -2,7 +2,8 @@
 1. To Do
 
 # Stagers
-1. To Do
+1. Recompiling Stagers
+2. Generating a Stageless Payload
 
 # Modules
 1. To Do
