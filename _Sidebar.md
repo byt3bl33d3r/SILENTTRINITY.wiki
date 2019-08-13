@@ -2,7 +2,7 @@
 1. [Home](https://github.com/byt3bl33d3r/SILENTTRINITY/wiki)
 
 # Getting Started
-1. Installation
+1. [Installation](https://github.com/byt3bl33d3r/SILENTTRINITY/wiki/Installation)
 
 # Stagers
 1. To Do
