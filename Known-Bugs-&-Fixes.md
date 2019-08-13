@@ -10,4 +10,4 @@ If you get this error run:
 
 `export OBJC_DISABLE_INITIALIZE_FORK_SAFETY=YES` 
 
-before you start `st.py` and it should work as normal. This is apparently a Python bug that needs to be addressed.
+before you start `teamserver.py` and it should work as normal. This is apparently a Python bug that needs to be addressed.
