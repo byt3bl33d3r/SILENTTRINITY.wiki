@@ -1,4 +1,4 @@
-# Setting Up a Development Environment
+# Installation
 
 - Python >= 3.7 is required.
 - Client & Teamserver have only been tested on Mac & Linux systems, however they *should* work on Windows as well.
