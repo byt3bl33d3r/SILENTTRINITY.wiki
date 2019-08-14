@@ -1,4 +1,4 @@
-# Updating the Mimikatz DLLs in the Mimikatz Module
+# Updating the Mimikatz DLLs for the Mimikatz Module
 
 1. Clone the Mimikatz Repo, and download Visual Studio
 2. Open the Mimikatz project solution in Visual Studio
