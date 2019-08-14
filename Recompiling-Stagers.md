@@ -4,5 +4,5 @@ Eventually the .NET assembly that comes with ST by default is gonna get flagged 
 
 1) Download Visual Studio and [Naga](https://github.com/byt3bl33d3r/Naga) (the SILENTTRINITY C# stager)
 2) Open the Naga Visual Studio solution file
-3) Compile it, it will generate "naga.exe"
+3) Compile it, it will generate ```naga.exe```
 4) Replace the old ```naga.exe``` in the [teamserver/data](../blob/master/core/teamserver/data/) directory with the newly compiled one
