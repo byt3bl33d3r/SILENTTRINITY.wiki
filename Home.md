@@ -1,4 +1,4 @@
-SILENTTRINITY is a modern, asynchronous, multiplayer & multiserver C2/post-exploitation framework. It's the culmination of an extensive amount of research by the author into using embedded third-party .NET scripting languages to dynamically call .NET API's. The aim of this tool is to shift the paradigm back to PowerShell style like attacks only without using PowerShell in anyway.
+SILENTTRINITY is a modern, asynchronous, multiplayer & multiserver C2/post-exploitation framework. It's the culmination of an extensive amount of research by the author into using embedded third-party .NET scripting languages to dynamically call .NET API's. The aim of this tool is to shift the paradigm back to PowerShell style like attacks (as it offers much more flexibility over traditional C# tradecraft)  only without using PowerShell in anyway.
 
 ST has numerous features that makes it stand out from other C2 frameworks, if I had to give you just 4 (for a complete list see the README):
 - **Collaborative** - you can share shells between multiple users and control multiple teamservers from a single client.
