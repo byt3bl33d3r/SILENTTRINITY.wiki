@@ -1,4 +1,4 @@
-# Generating Stageless Payloads
+# Generating a Stageless .NET Assembly
 
 It's possible to generate stageless payloads although as of writing the process is not automated and a little tedious.
 
