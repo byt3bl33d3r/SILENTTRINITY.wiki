@@ -10,6 +10,7 @@ It's possible to generate stageless payloads although as of writing the process 
 
   - ```booc.exe -r:System.Web.Extensions stage.boo```
 
-- Create a new executable with ILMerge so the resulting assembly will have the Boolang Dlls necessary for it to run with the following command
-
-  - ```ILMerge.exe /out:stageless_st.exe /v4 .\stage.exe Boo.Lang.dll Boo.Lang.Compiler.dll Boo.Lang.Extensions.dll Boo.Lang.Parser.dll``` 
+- Create a new executable with ILMerge so the resulting assembly will have the Boolang Dlls necessary for it to run with the following command:
+```
+ILMerge.exe /out:stageless.exe /v4 stage.exe Boo.Lang.dll Boo.Lang.Compiler.dll Boo.Lang.Extensions.dll Boo.Lang.Parser.dll
+```
