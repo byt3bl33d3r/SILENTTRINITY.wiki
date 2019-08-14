@@ -1,4 +1,6 @@
-SILENTTRINITY is modern, asynchronous, multiplayer & multiserver C2/post-exploitation framework powered by Python 3 and .NETs DLR. ST has numerous features that makes it stand out from other C2 frameworks, if I had to give you just 4 (for a complete list see the README):
+SILENTTRINITY is a modern, asynchronous, multiplayer & multiserver C2/post-exploitation framework. It's the culmination of an extensive amount of research by the author into using embedded third-party .NET scripting languages to dynamically call .NET API's. The aim of this tool is to shift the paradigm back to PowerShell style like attacks only without using PowerShell in anyway.
+
+ST has numerous features that makes it stand out from other C2 frameworks, if I had to give you just 4 (for a complete list see the README):
 - **Collaborative** - you can share shells between multiple users and control multiple teamservers from a single client.
 - **Fully Modular** - Modules, Listeners, Stagers etc.. are completely modular and designed to be easily extended.
 - **Modern CLI Interface** - Tab completion plus a lot of bells and whistles that make it look like an actual CLI from the 21st century.
