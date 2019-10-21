@@ -1,4 +1,4 @@
-# Porting Over Existing C# Tools/Tradecraft
+# Porting Over Existing C# Tools & Tradecraft
 
 One of the downsides of using Boo for tasking is that you can't directly take advantage of existing C# tradecraft and tools without first porting them over to Boo-Lang. (Obviously you could use the `execute-assembly` module but that would be cheating).
 
