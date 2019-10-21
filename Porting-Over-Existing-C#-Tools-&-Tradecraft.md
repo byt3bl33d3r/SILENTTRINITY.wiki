@@ -4,7 +4,7 @@ One of the downsides of using Boo for tasking is that you can't directly take ad
 
 This can be extremely time consuming, especially on larger codebases.
 
-However, I have a partial solution for this! [SharpDevelop 4.4](https://github.com/icsharpcode/SharpDevelop) incredibly enough has a C# to Boo translator and its super easy to use:
+However, I have a partial solution for this! [SharpDevelop 4.4](https://github.com/icsharpcode/SharpDevelop) , incredibly enough, has a C# to Boo translator and its super easy to use:
 
 - Download [SharpDevelop 4.4](https://github.com/icsharpcode/SharpDevelop/releases) (the most recent versions removed support for Boo so it has to be this specific version)
 - Paste in your C# code
