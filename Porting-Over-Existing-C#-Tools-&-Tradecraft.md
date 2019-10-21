@@ -13,4 +13,4 @@ However, I have a partial solution for this! [SharpDevelop 4.4](https://github.c
 
 Now obviously it won't work perfectly with every C# code base cause Boo doesn't support a lot of C#'isms like LINQ syntax etc.. so if you see an error when converting the code, you're gonna have to comment out the line the error occurs on and port it over manually.
 
-However its a huge time saver! I managed to convert the SeatBelt (6000 lines of C# code) over to Boo in under 20 min as supposed to weeks :)
+However its a huge time saver! I managed to convert [SeatBelt](https://github.com/byt3bl33d3r/SILENTTRINITY/blob/master/core/teamserver/modules/boo/src/seatbelt.boo) (which was around 6000 lines of C# code) over to Boo in under 20 min as supposed to weeks :)
