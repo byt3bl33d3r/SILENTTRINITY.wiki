@@ -9,7 +9,7 @@ However, I have a partial solution for this! [SharpDevelop 4.4](https://github.c
 - Download [SharpDevelop 4.4](https://github.com/icsharpcode/SharpDevelop/releases) (the most recent versions removed support for Boo so it has to be this specific version)
 - Paste in your C# code
 - Go to Tools -> Convert Code -> Boo
-- Magic! You're code is now 90% ready to be used in SILENTTRINITY!
+- Magic! Your code is now 90% ready to be used in SILENTTRINITY!
 
 Now obviously it won't work perfectly with every C# code base cause Boo doesn't support a lot of C#'isms like LINQ syntax etc.. so if you see an error when converting the code, you're gonna have to comment out the line the error occurs on and port it over manually.
 
