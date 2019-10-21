@@ -16,7 +16,9 @@
 # Advanced
 1. [Recompiling Stagers](https://github.com/byt3bl33d3r/SILENTTRINITY/wiki/Recompiling-Stagers)
 2. [Generating Stageless Payloads](https://github.com/byt3bl33d3r/SILENTTRINITY/wiki/Generating-a-Stageless-.NET-Assembly)
-3. [Updating the Mimikatz DLLs for the Mimikatz Module](https://github.com/byt3bl33d3r/SILENTTRINITY/wiki/Updating-the-Mimikatz-DLLs-for-the-Mimikatz-Module)
+3. [Porting Over Existing C# Tools & Tradecraft](https://github.com/byt3bl33d3r/SILENTTRINITY/wiki/Porting-Over-Existing-C%23-Tools-&-Tradecraft)
+
 
 # Misc
-1. [Known Bugs & Fixes](https://github.com/byt3bl33d3r/SILENTTRINITY/wiki/Known-Bugs-&-Fixes)
+1. [Updating the Mimikatz DLLs for the Mimikatz Module](https://github.com/byt3bl33d3r/SILENTTRINITY/wiki/Updating-the-Mimikatz-DLLs-for-the-Mimikatz-Module)
+2. [Known Bugs & Fixes](https://github.com/byt3bl33d3r/SILENTTRINITY/wiki/Known-Bugs-&-Fixes)
