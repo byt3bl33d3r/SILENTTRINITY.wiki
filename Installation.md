@@ -10,7 +10,7 @@ brew install python@3
 ```
 
 1. [MacOSX](https://github.com/byt3bl33d3r/SILENTTRINITY/wiki/Installation#macosx)
-2. [Ubuntu/Debian/Kali]()
+2. [Ubuntu/Debian/Kali](https://github.com/byt3bl33d3r/SILENTTRINITY/wiki/Installation#ubuntudebiankali)
 3. [Installing from Source]()
 
 # MacOSX
