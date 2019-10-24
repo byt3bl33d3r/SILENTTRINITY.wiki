@@ -1,40 +1,30 @@
 # Installation
 
-- Python >= 3.7 is required.
-- Client & Teamserver have only been tested on Mac & Linux systems, however they *should* work on Windows as well.
-- Use Virtualenvs for everything, especially if you decide to use Kali
+SILENTTRINITY requires Python 3.7 or above.
 
-If your running a *nix system that has an older version of Python installed it is *highly* reccommended to use [pyenv](https://github.com/pyenv/pyenv) to install Python >= 3.7.
+If your running a *nix system that has an older version of Python installed it is *highly* recommended to use [pyenv](https://github.com/pyenv/pyenv) to install it.
 
-## OSX
-Use Homebrew to install Python 3:
-```bash
+For Mac's, use Homebrew to install Python 3:
+```
 brew install python@3
 ```
 
-Clone the repo and use [pipenv](https://github.com/pypa/pipenv) to install the dependencies for the Client & Teamserver:
+1. [MacOSX]()
+2. [Ubuntu/Debian/Kali]()
+3. [Installing from Source]()
+
+# MacOSX
+
+Use the latest binary available under the "Actions" Tab, select the latest build and download the MacOSx Binary under the Artifacts tab.
+
+# Ubuntu/Debian/Kali
+
+Use the latest binary available under the "Actions" Tab, select the latest build and download the Ubuntu Binary under the Artifacts tab. It should work on most Debian & Ubuntu based distros.
+
+# Installing from Source
 
 ```bash
-git clone https://github.com/byt3bl33d3r/SILENTTRINITY
-pip3 install pipenv && pipenv install && pipenv shell
-```
-
-## Ubuntu 18.04 setup
-```
-sudo apt-get install -y make build-essential libssl-dev zlib1g-dev libbz2-dev \
-libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev \
-xz-utils tk-dev libffi-dev liblzma-dev python-openssl git
-curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer | bash
-cat <<'EOF' >> ~/.bashrc
-export PATH="$HOME/.pyenv/bin:$PATH"
-eval "$(pyenv init -)"
-eval "$(pyenv virtualenv-init -)"
-EOF
-source ~/.bashrc
-pyenv install 3.7-dev
-git clone https://github.com/byt3bl33d3r/SILENTTRINITY
-cd SILENTTRINITY
-pyenv local 3.7-dev
-pip3 install pipenv && pipenv install && pipenv shell
-pip3 install -r requirements.txt
+#~ git clone https://github.com/byt3bl33d3r/SILENTTRINITY
+#~ pip3 install --user pipenv && pipenv install && pipenv shell
+#~ python st.py
 ```
