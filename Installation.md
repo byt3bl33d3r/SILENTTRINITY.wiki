@@ -9,7 +9,7 @@ For Mac's, use Homebrew to install Python 3:
 brew install python@3
 ```
 
-1. [MacOSX]()
+1. [MacOSX](https://github.com/byt3bl33d3r/SILENTTRINITY/wiki/Installation#macosx)
 2. [Ubuntu/Debian/Kali]()
 3. [Installing from Source]()
 
