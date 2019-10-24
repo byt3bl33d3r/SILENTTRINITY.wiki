@@ -3,6 +3,7 @@
 
 # Getting Started
 1. [Installation](https://github.com/byt3bl33d3r/SILENTTRINITY/wiki/Installation)
+2. [Basic Usage](https://github.com/byt3bl33d3r/SILENTTRINITY/wiki/Basic-Usage)
 
 # Stagers
 1. To Do
