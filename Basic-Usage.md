@@ -9,7 +9,7 @@ Connect to a Teamserver:
 **Note the wss:// (two s's) in the URL which indicates an encrypted websocket connection (TLS), without this all traffic from the client to the teamserver will be in cleartext!**
 
 ```bash
-python3 st client wss://username:<teamserver_password>@<teamserver_ip>:5000
+python3 st client wss://<username>:<teamserver_password>@<teamserver_ip>:5000
 ```
 
 Alternatively, run ```st``` without any arguments and connect to a Teamserver manually using the CLI menu:
