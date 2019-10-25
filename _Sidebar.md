@@ -14,6 +14,9 @@
 # Sessions
 1. To Do
 
+# Security
+1. [Teamserver Security Considreations/Guidelines](https://github.com/byt3bl33d3r/SILENTTRINITY/wiki/Teamserver-Security-Considerations-Guidelines)
+
 # Advanced
 1. [Recompiling Stagers](https://github.com/byt3bl33d3r/SILENTTRINITY/wiki/Recompiling-Stagers)
 2. [Generating Stageless Payloads](https://github.com/byt3bl33d3r/SILENTTRINITY/wiki/Generating-a-Stageless-.NET-Assembly)
