@@ -23,6 +23,8 @@ Use the latest binary available under the "Actions" Tab, select the latest build
 
 # Installing from Source
 
+**Note: Unless you're planning on modifying the source code, creating modules etc.. you should be using the binary as described above**
+
 ```bash
 #~ git clone https://github.com/byt3bl33d3r/SILENTTRINITY
 #~ pip3 install --user pipenv && pipenv install && pipenv shell
