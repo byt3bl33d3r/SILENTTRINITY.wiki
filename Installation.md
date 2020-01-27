@@ -1,6 +1,6 @@
 # Installation
 
-SILENTTRINITY requires Python 3.7 or above.
+**SILENTTRINITY requires Python 3.7 or above.**
 
 If your running a *nix system that has an older version of Python installed it is *highly* recommended to use [pyenv](https://github.com/pyenv/pyenv) to install it.
 
